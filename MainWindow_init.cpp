@@ -172,7 +172,7 @@ void MainWindow::InitializeComponent() {
   MultButton = AddButton(6, 506, 58, 23, "*", "16", "X>Y?", "Y");
   N1Button = AddButton(91, 506, 58, 23, "1", "36", "FIX", "Z");
   N2Button = AddButton(176, 506, 58, 23, "2", "76", "SCI", "=");
-  N3Button = AddButton(261, 506, 58, 23, "3", "86", "ENT", "?");
+  N3Button = AddButton(261, 506, 58, 23, "3", "86", "ENG", "?");
 
   DivButton = AddButton(6, 565, 58, 23, "/", "17", "X=0?", ":");
   N0Button = AddButton(91, 565, 58, 23, "0", "37", "PI", "SPACE");
